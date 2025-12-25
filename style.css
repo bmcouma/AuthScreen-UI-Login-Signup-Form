@@ -14,7 +14,7 @@
         justify-content: center;
         align-items: center;
         min-height: 100vh;
-        background: #1a1a2e;
+        background: linear-gradient(135deg, #001f3f 0%, #0a3d5c 100%);
         padding: 20px;
     }
 
@@ -27,7 +27,7 @@
     }
 
     .footer a {
-        color: #00d4ff;
+        color: #c0c0c0;
         text-decoration: none;
         font-weight: 600;
         transition: .3s;
@@ -35,7 +35,7 @@
 
     .footer a:hover {
         text-decoration: underline;
-        color: #00b8d4;
+        color: #ffffff;
     }
 
     .auth-wrapper {
@@ -43,8 +43,8 @@
         width: 100%;
         max-width: 800px;
         height: 500px;
-        border: 2px solid #00d4ff;
-        box-shadow: 0 0 25px #00d4ff;
+        border: 2px solid #c0c0c0;
+        box-shadow: 0 0 25px rgba(192, 192, 192, 0.5);
         overflow: hidden;
     }
 
@@ -208,7 +208,7 @@
 
     .field-wrapper input:focus,
     .field-wrapper input:valid {
-        border-bottom: 2px solid #00d4ff;
+        border-bottom: 2px solid #c0c0c0;
     }
 
     .field-wrapper label {
@@ -224,7 +224,7 @@
     .field-wrapper input:focus~label,
     .field-wrapper input:valid~label {
         top: -5px;
-        color: #00d4ff;
+        color: #c0c0c0;
     }
 
     .field-wrapper i {
@@ -238,7 +238,7 @@
 
     .field-wrapper input:focus~i,
     .field-wrapper input:valid~i {
-        color: #00d4ff;
+        color: #c0c0c0;
     }
 
     .submit-button {
@@ -250,9 +250,10 @@
         cursor: pointer;
         font-size: 16px;
         font-weight: 600;
-        border: 2px solid #00d4ff;
+        border: 2px solid #c0c0c0;
         overflow: hidden;
         z-index: 1;
+        color: #fff;
     }
 
     .submit-button::before {
@@ -260,7 +261,7 @@
         position: absolute;
         height: 300%;
         width: 100%;
-        background: linear-gradient(#1a1a2e, #00d4ff, #1a1a2e, #00d4ff);
+        background: linear-gradient(#001f3f, #c0c0c0, #001f3f, #c0c0c0);
         top: -100%;
         left: 0;
         z-index: -1;
@@ -279,7 +280,7 @@
 
     .switch-link a {
         text-decoration: none;
-        color: #00d4ff;
+        color: #c0c0c0;
         font-weight: 600;
     }
 
@@ -384,7 +385,7 @@
         top: -5px;
         height: 600px;
         width: 850px;
-        background: linear-gradient(45deg, #1a1a2e, #00d4ff);
+        background: linear-gradient(45deg, #001f3f, #0a3d5c);
         transform: rotate(10deg) skewY(40deg);
         transform-origin: bottom right;
         transition: 1.5s ease;
@@ -402,8 +403,8 @@
         top: 100%;
         height: 700px;
         width: 850px;
-        background: #1a1a2e;
-        border-top: 3px solid #00d4ff;
+        background: #001f3f;
+        border-top: 3px solid #c0c0c0;
         transform: rotate(0deg) skewY(0deg);
         transform-origin: bottom left;
         transition: 1.5s ease;
